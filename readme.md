@@ -1,4 +1,4 @@
-# Image Morpther!
+# Image Morpher!
 
 What does it do? Basically, it's randomly shuffle an image and see if it looks like another image.
 And if it looks more like the image it's trying to reach, it'll keep it. Otherwise it resets.
